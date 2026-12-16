@@ -101,6 +101,9 @@ DEFAULT_EDGE_HOSTS = [
 #    "icook.tw:8443",
 #    "ip.sb:8443",
      "spring.io:443",
+     "fbi.gov:443",
+     "worldvectorlogo.com:2087",
+     "www.scayle.com:2087",
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
