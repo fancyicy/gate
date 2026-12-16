@@ -102,8 +102,10 @@ DEFAULT_EDGE_HOSTS = [
 #    "ip.sb:8443",
      "spring.io:443",
      "fbi.gov:443",
-     "worldvectorlogo.com:2087",
-     "www.scayle.com:2087",
+     "constitution.congress.gov:443",
+     "guide.for.edu.sg:2087",
+     "www.vmware.com:2083",
+     "www.shopify.com:443",
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
